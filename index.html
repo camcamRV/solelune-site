@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sole Lune · Video, content & strategy</title>
+<meta name="description" content="Sole Lune is a small creative studio for video editing, motion graphics, content marketing and content strategy. Send us a raw clip and get a free sample edit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%23A8C6E7'/%3E%3Cpath d='M30 9a16 16 0 1 0 10 24A13 13 0 1 1 30 9z' fill='%23F7F1E5'/%3E%3C/svg%3E">
+<meta property="og:title" content="Sole Lune · Video, content & strategy">
+<meta property="og:description" content="Real stories. Creative edits. Videos that connect. Send us a raw clip and get a free sample edit.">
+<meta property="og:image" content="https://solelune.site/web/us.jpg">
+<meta property="og:url" content="https://solelune.site/">
+<meta name="theme-color" content="#F7F1E5">
+<meta name="claude:search" content="Bilingual retro scrapbook portfolio for a video, content and strategy studio. Opens like a camcorder viewfinder with a blinking REC light around a clipped press-pass card with the founders' photo, sprinkled with sun, moon, star and heart stickers. Includes washi-taped notes, a studio profile, a phone where visitors post a reel to Instagram step by step, a polaroid wall of video concepts, packages shown as VHS tapes sliding out of their sleeves, and a little survey where clients send a raw clip for a free sample, while an example clip previews the edits they pick. Soft pastel blue and warm beige.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Gloock&family=Poppins:wght@400;500;600&family=Caveat:wght@600;700&family=Allura&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, playful, direct; a creator studio scrapbook, a little retro.
+   IDEA: a camcorder viewfinder over a scrapbook: REC light, timecode, press pass, washi tape, polaroids, storyboards.
+   PICTURE: the press-pass card inside the viewfinder; sun and moon stickers (Sole + Lune); VHS tapes for packages ; an example clip that previews the chosen edits.
+   COLOUR: the user's palettes: old burgundy #2E4466 ink and dark bands, cloud puff #FFF7D6 and buttermilk #F1E6CF paper, pastel/dewy blue #C1DBE8/#A8C6E7 stripes, morning breeze #7FA8D6 and sunwashed #FCE9B4 accents.
+   TYPE: Merriweather 900 headlines, Gloock retro caps, Poppins body, Allura script, Caveat handwriting. */
+:root{color-scheme:light;--cream:#F7F1E5;--paper:#FFFCF5;--wine:#5577AD;--wine2:#46669A;--ink:#2E4466;--mute:#66768F;--sky:#CFE0F1;--sky2:#A8C6E7;--blue:#7FA8D6;--butter:#F1E6CF;--sun:#FCE9B4;--gold:#E8C26A;--line:#e7dfcf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:900;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,46px)}
+p{margin:0}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sky2);outline-offset:3px}
+.caps{font-family:Gloock,Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.sc{font:clamp(32px,3.2vw,44px)/1 Allura,cursive;color:var(--wine);display:block}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.band{padding:clamp(52px,6vw,100px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.grid{background-color:var(--cream);background-image:linear-gradient(rgba(168,198,231,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(168,198,231,.5) 1px,transparent 1px);background-size:34px 34px}
+.grid.b{background-color:var(--butter);background-image:linear-gradient(rgba(46,68,102,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(46,68,102,.12) 1px,transparent 1px)}
+.stripes{background:repeating-linear-gradient(90deg,var(--sky) 0 42px,var(--cream) 42px 78px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--wine);color:#fff;border:0;box-shadow:0 4px 0 var(--wine2)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.cream{background:var(--cream);color:var(--wine);box-shadow:0 4px 0 #d8c8a6}
+.star{position:absolute;width:var(--s,28px);color:var(--c,var(--gold));pointer-events:none;filter:drop-shadow(0 1px 0 rgba(255,255,255,.7))}
+.tape{position:absolute;width:96px;height:26px;top:-13px;left:50%;transform:translateX(-50%) rotate(-3deg);background-color:var(--sky2);background-image:radial-gradient(#fff 2.2px,transparent 2.7px);background-size:12px 12px;opacity:.95}
+.tape.sun{background-color:var(--sun)}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:var(--cream);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:10px max(5vw,16px);max-width:none}
+.logo{text-decoration:none;font:900 22px Merriweather,serif;margin-right:auto;display:flex;gap:6px;align-items:baseline;color:var(--wine)}
+.logo i{font:32px Allura,cursive;font-style:normal}
+.links{display:flex;gap:4px 24px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
+.lang{display:flex;border:2px solid var(--wine);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;padding:4px 13px;min-height:36px;font-size:13px;font-weight:600;color:var(--wine)}
+.lang button[aria-pressed=true]{background:var(--wine);color:#fff}
+/* hero: camcorder viewfinder */
+.hero{position:relative;background-color:var(--sky2);background-image:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:34px 34px;color:var(--ink);padding:clamp(70px,7vw,110px) max(6vw,22px) clamp(70px,7vw,104px);overflow:hidden}
+.osd{position:absolute;inset:clamp(12px,2vw,26px);pointer-events:none;font:600 clamp(11px,1.1vw,14px) Poppins;letter-spacing:.08em;color:var(--ink)}
+.osd i{position:absolute;width:clamp(26px,4vw,48px);height:clamp(26px,4vw,48px);border:3px solid var(--ink);opacity:.85}
+.osd i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.osd i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}.osd i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.osd i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.rec{position:absolute;top:clamp(8px,1.2vw,16px);left:clamp(36px,5vw,62px);display:flex;align-items:center;gap:8px}
+.rec b{width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--ink),0 0 12px var(--sun);animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:.15}}
+.tc{position:absolute;top:clamp(8px,1.2vw,16px);right:clamp(36px,5vw,62px);font-variant-numeric:tabular-nums}
+.sp{position:absolute;bottom:clamp(8px,1.2vw,16px);left:clamp(36px,5vw,62px)}
+.bat{position:absolute;bottom:clamp(8px,1.2vw,16px);right:clamp(36px,5vw,62px);display:flex;gap:6px;align-items:center}
+.bat svg{width:30px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center;position:relative}
+.kick{font:clamp(30px,3vw,40px)/1 Allura,cursive;color:var(--ink)}
+.hero h1{font-size:clamp(38px,5.2vw,68px);margin:10px 0 0;color:var(--ink)}
+.hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--ink);margin:20px 0 28px;max-width:31em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.passwrap{position:relative;padding-top:34px;justify-self:center;width:min(100%,500px)}
+.pass{position:relative;container-type:inline-size;background:var(--butter);color:var(--wine2);border-radius:18px;padding:clamp(18px,4cqi,28px);box-shadow:0 26px 50px rgba(30,20,18,.45),inset 0 0 0 2px rgba(46,68,102,.25);transform-origin:50% -30px;animation:sway 6s ease-in-out infinite}
+.pass::before{content:"";position:absolute;inset:9px;border:1.5px solid rgba(46,68,102,.35);border-radius:12px;pointer-events:none}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(1.2deg)}}
+.binder{position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:84px;z-index:2;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
+.pin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.pass .t1{display:block;font-size:clamp(22px,7.6cqi,40px)}
+.pass .nm{font:clamp(40px,14cqi,66px)/.9 Allura,cursive;color:var(--wine);display:block;margin:6px 0 4px}
+.pass .tg{font:600 clamp(10px,2.5cqi,13px)/1.5 Poppins;letter-spacing:.1em;text-transform:uppercase}
+.photo{position:relative;background:#fff;padding:8px 8px 30px;transform:rotate(3deg);box-shadow:0 10px 18px rgba(46,68,102,.25)}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.photo .hand{position:absolute;left:0;right:0;bottom:4px;text-align:center;font-size:clamp(15px,4.4cqi,21px);color:var(--wine)}
+.bar{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:16px}
+.code{height:38px;flex:1;max-width:220px;background:repeating-linear-gradient(90deg,var(--wine2) 0 2px,transparent 2px 4px,var(--wine2) 4px 7px,transparent 7px 9px,var(--wine2) 9px 10px,transparent 10px 14px)}
+.bar small{font:600 11px Poppins;letter-spacing:.14em}
+@container (max-width:360px){.pin{grid-template-columns:minmax(0,1fr) 42%}}
+/* why */
+.whyhead{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap}
+.whyhead h2{font-family:Gloock,serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,4.6vw,58px);color:var(--wine);line-height:1}
+.whyhead p{font:600 14px Poppins;letter-spacing:.08em;text-transform:uppercase;max-width:24em;color:var(--wine)}
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin-top:56px}
+.note{position:relative;background:var(--paper);padding:34px 22px 26px;box-shadow:0 10px 20px rgba(46,68,102,.12);transform:rotate(var(--r))}
+.note .hand{font-size:30px;color:var(--wine);display:block;line-height:1}
+.note p{font-size:15px;margin-top:8px;color:var(--mute)}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.about .l{background:var(--wine2);color:var(--cream);padding:clamp(44px,5vw,84px) max(5vw,16px);position:relative}
+.about .l .sc{color:var(--butter);font-size:clamp(44px,4.4vw,70px);text-wrap:balance}
+.about .l p{margin-top:18px;color:#eef2f8;max-width:32em}
+.svc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.svc span{border:1.5px solid var(--butter);color:var(--butter);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+.about .r{padding:clamp(44px,5vw,84px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:30px;align-items:center}
+.pol{position:relative;background:#fff;padding:12px 12px 52px;box-shadow:0 16px 30px rgba(46,68,102,.22);transform:rotate(-4deg)}
+.phw{position:relative;display:block}
+.cover-stk{position:absolute;left:66%;top:85%;width:19%;transform:translate(-50%,-50%) rotate(-10deg);filter:drop-shadow(0 3px 4px rgba(46,68,102,.3));pointer-events:none}
+.pol img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 62%}
+.pol .hand{position:absolute;left:8px;right:8px;bottom:10px;text-align:center;font-size:20px;line-height:1;text-wrap:balance;color:var(--wine)}
+.card{background:var(--paper);padding:24px;box-shadow:0 10px 24px rgba(46,68,102,.14)}
+.card h3{font-family:Gloock,serif;font-weight:400;text-transform:uppercase;font-size:26px;margin-bottom:10px;color:var(--wine)}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);font-size:14px}
+.card dt,.card dd{border-top:1px solid var(--line);padding:8px 0;margin:0}
+.card dt{font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding-right:14px;padding-top:10px;color:var(--wine)}
+.card dd{color:var(--mute)}
+/* styles: instagram upload */
+.styles{text-align:center}
+.styles h2,.styles .lead{background:var(--cream);display:inline-block;padding:6px 18px}
+.styles h2{font-family:Gloock,serif;font-weight:400;text-transform:uppercase;color:var(--wine);font-size:clamp(32px,4vw,52px)}
+.styles .lead{display:block;width:fit-content;margin:8px auto 0;color:var(--mute);font-size:15px;max-width:34em}
+.board{position:relative;max-width:940px;margin:40px auto 0;display:grid;grid-template-columns:1fr auto 1fr;gap:24px 44px;align-items:center}
+.col{display:grid;gap:46px}
+.fd{position:relative;width:min(100%,210px);aspect-ratio:1.3;border:0;border-radius:6px 14px 14px 14px;background:var(--wine);color:var(--cream);text-align:left;padding:18px 16px;font:700 17px/1.2 Merriweather,serif;box-shadow:0 12px 22px rgba(46,68,102,.3);transition:transform .25s;display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
+.fd::before{content:"";position:absolute;top:-14px;left:0;width:46%;height:18px;background:inherit;border-radius:8px 14px 0 0}
+.fd small{font:500 12px Poppins;color:inherit;opacity:.8}
+.fd[data-c=daily]{background:var(--blue);color:var(--ink)}.fd[data-c=influencer]{background:var(--sun);color:var(--ink)}.fd[data-c=marketing]{background:var(--sky2);color:var(--ink)}
+.fd .bow{position:absolute;top:-26px;right:12px;width:28px;color:var(--gold)}
+.fd[aria-pressed=true]{box-shadow:0 0 0 4px #fff,0 0 0 7px var(--ink),0 12px 22px rgba(46,68,102,.3)}
+.col.lft .fd{justify-self:end;transform:rotate(-4deg)}.col.rgt .fd{transform:rotate(4deg)}
+.fd:hover,.fd[aria-pressed=true]{transform:rotate(0) translateY(-6px)!important}
+.phone{width:min(280px,76vw,calc((100svh - 130px)*9/19));aspect-ratio:9/19;background:#151012;border-radius:42px;padding:10px;box-shadow:0 26px 46px rgba(46,68,102,.35);position:relative;text-align:left}
+.phone::after{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:78px;height:20px;border-radius:20px;background:#151012;z-index:3}
+.scr{position:relative;width:100%;height:100%;border-radius:32px;overflow:hidden;background:#fff;color:#111;display:flex;flex-direction:column;font-size:13px}
+.igbar{display:grid;grid-template-columns:44px 1fr 64px;align-items:center;padding:34px 8px 8px;font-weight:600;text-align:center;border-bottom:1px solid #eee}
+.igbar button{border:0;background:none;min-height:36px;font-weight:600;font-size:14px}
+.igbar .nx{color:#2f6fed}
+.igbar .nx:disabled{color:#bcc6d6}
+.igbar .nx.go{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.igprev{position:relative;background:#000;flex:1;min-height:0;display:grid;place-items:center}
+.igprev img,.igprev video{width:100%;height:100%;object-fit:contain;display:block}
+.iggal{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff;padding-top:2px}
+.iggal button{border:0;padding:0;aspect-ratio:1;background:#000;position:relative}
+.iggal img{width:100%;height:100%;object-fit:cover;display:block}
+.iggal button.on::after{content:"1";position:absolute;top:5px;right:5px;width:20px;height:20px;border-radius:50%;background:#2f6fed;color:#fff;font-size:11px;display:grid;place-items:center;border:2px solid #fff}
+.igcapt{position:absolute;left:10%;right:10%;bottom:14%;text-align:center;background:#fff;color:#111;font-weight:700;border-radius:6px;padding:4px 6px;font-size:12px;opacity:0;transform:translateY(8px);transition:.4s}
+.igcapt.on{opacity:1;transform:none}
+.tools{display:flex;justify-content:space-around;padding:10px 6px;background:#111;color:#8b8b8b;font-size:11px;font-weight:600}
+.tools span{transition:color .3s}.tools span.on{color:#fff}
+.tl{position:relative;height:46px;background:#111;padding:6px 14px 10px}
+.strip{height:100%;border-radius:4px;background-size:auto 100%;background-repeat:repeat-x}
+.hd{position:absolute;top:4px;bottom:8px;width:8px;background:#fff;border-radius:3px}
+.hd.l{left:12px;animation:trimL 1.6s .3s ease-out forwards}.hd.r{right:12px;animation:trimR 1.6s .3s ease-out forwards}
+@keyframes trimL{to{left:22%}}@keyframes trimR{to{right:18%}}
+.igshare{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:12px;border-bottom:1px solid #eee}
+.igshare img{width:72px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:#000}
+.igshare img.h{aspect-ratio:16/9;align-self:start}
+.igshare p{font-size:13px;line-height:1.4;min-height:5em}
+.igshare p::after{content:"|";animation:blink .8s steps(1) infinite;color:#2f6fed}
+.igrows{list-style:none;margin:0;padding:0;flex:1}
+.igrows li{padding:12px;border-bottom:1px solid #eee;display:flex;justify-content:space-between}
+.igrows li::after{content:"›";color:#999}
+.igbtn{margin:12px;min-height:46px;border:0;border-radius:10px;background:#2f6fed;color:#fff;font-weight:600;font-size:15px}
+.igbtn.go{animation:pulse 1s ease-in-out infinite}
+.igup{flex:1;display:flex;flex-direction:column;gap:10px;padding:40px 16px;align-items:center;justify-content:center;background:#fafafa}
+.igup .pb{width:100%;height:6px;border-radius:6px;background:#e5e5e5;overflow:hidden}
+.igup .pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af);animation:fill 1.6s ease-in-out forwards}
+@keyframes fill{to{width:100%}}
+.igup img{width:96px;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}
+.reel{position:relative;flex:1;background:#000;color:#fff}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.side{position:absolute;right:8px;bottom:70px;display:grid;gap:14px;justify-items:center}
+.side button{border:0;background:none;color:#fff;width:40px;height:40px;display:grid;place-items:center}
+.side svg{width:26px;height:26px}
+.side .lk.on svg{color:#ff3b5c;animation:pop .4s}
+@keyframes pop{50%{transform:scale(1.4)}}
+.meta{position:absolute;left:10px;right:56px;bottom:12px;font-size:12px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.meta b{display:block}
+.toast{position:absolute;top:40px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.95);color:#111;border-radius:999px;padding:6px 14px;font-weight:600;font-size:12px;white-space:nowrap;animation:fadeout 2.6s forwards}
+@keyframes fadeout{80%{opacity:1}to{opacity:0}}
+.again{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:999px;background:rgba(255,255,255,.92);color:#111;font-weight:600;padding:10px 18px;min-height:44px;opacity:0;transition:.3s}
+.reel:hover .again,.again:focus-visible{opacity:1}
+.seeall{display:inline-block;margin-top:26px;background:var(--cream);padding:6px 16px;border-radius:999px;font-weight:600;color:var(--wine)}
+/* featured */
+.feat .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,60px);align-items:center}
+.feat h2{font-family:Gloock,serif;font-weight:400;text-transform:uppercase;color:var(--wine);font-size:clamp(34px,4.4vw,56px)}
+.feat dl{margin:24px 0 0}
+.feat dt{font:32px Allura,cursive;color:var(--wine);line-height:1}
+.feat dd{margin:2px 0 14px;color:var(--ink);font-size:15px}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.ph{border:0;padding:7px;background:var(--paper);border-radius:28px;display:block;width:100%;box-shadow:0 14px 26px rgba(46,68,102,.2)}
+.ph video{width:100%;aspect-ratio:9/16;object-fit:contain;display:block;border-radius:21px;background:#000}
+.phcap{text-align:center;margin-top:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--wine)}
+/* work */
+.workhead{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap}
+.workhead p{color:var(--mute);max-width:30em}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:40px;padding-left:12px}
+.tb{border:0;border-radius:14px 14px 0 0;padding:10px 20px 8px;background:var(--sky);font:700 24px Caveat,cursive;min-height:48px;color:var(--wine2)}
+.tb small{font:600 12px Poppins;opacity:.65;margin-left:6px}
+.tb[aria-selected=true]{background:var(--wine);color:#fff}
+.tray{background:var(--wine);border-radius:4px 18px 18px 18px;padding:clamp(24px,3vw,44px);box-shadow:0 18px 34px rgba(46,68,102,.25)}
+.tray .lead{color:#eef2f8;margin-bottom:28px}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:34px 26px}
+.pc{display:block;width:100%;position:relative;border:0;background:#fff;padding:10px 10px 58px;text-align:left;box-shadow:0 10px 22px rgba(0,0,0,.3);transform:rotate(var(--r));transition:transform .3s;animation:drop .45s both;animation-delay:calc(var(--i)*50ms)}
+@keyframes drop{from{opacity:0;transform:translateY(24px) rotate(var(--r))}}
+.pc:hover{transform:rotate(0) scale(1.04);z-index:2}
+.pc .ph2{display:block;position:relative;aspect-ratio:4/5;background:#e9dccb;overflow:hidden}
+.pc .ph2 img,.pc .ph2 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc .hand{position:absolute;left:12px;right:12px;bottom:8px;height:44px;display:flex;align-items:center;font-size:21px;line-height:1;color:var(--wine);overflow:hidden}
+.len{position:absolute;bottom:8px;right:8px;background:rgba(28,42,68,.75);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.cpt{position:absolute;top:8px;left:8px;background:var(--cream);color:var(--wine);font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--wine)}
+.cpt.cl{background:var(--sun);border-color:var(--ink);color:var(--ink)}
+/* packages: storyboards */
+.pkhead{text-align:center;padding:clamp(40px,5vw,70px) 16px}
+.pkhead h2{background:var(--cream);display:inline-block;padding:6px 18px;font-family:Gloock,serif;font-weight:400;text-transform:uppercase;color:var(--wine);font-size:clamp(32px,4vw,52px)}
+.pkhead p{background:var(--cream);display:inline-block;padding:4px 14px;margin-top:10px;color:var(--mute)}
+.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(34px,4vw,60px) 0;border-bottom:1px solid var(--line)}
+.pk:nth-child(even) .txt{order:2}
+.pk .num{font:900 clamp(26px,3vw,36px) Merriweather,serif;color:var(--wine)}
+.pk h3{font:600 13px Poppins;letter-spacing:.14em;text-transform:uppercase;margin:4px 0 10px;color:var(--wine)}
+.pk h4{font:700 26px Caveat,cursive;margin:0 0 8px;color:var(--mute)}
+.pk p{color:var(--mute);max-width:30em}
+.pk ul{margin:14px 0 22px;padding-left:18px;font-size:15px;display:grid;gap:4px}
+/* try */
+/* free-sample pill (phones) */
+.freeb{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));z-index:40;translate:-50% 140%;opacity:0;transition:translate .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s;background:var(--ink);color:#fff;font:600 15px Poppins;padding:13px 24px;border-radius:999px;box-shadow:0 10px 24px rgba(46,68,102,.35),0 0 0 3px var(--paper);white-space:nowrap;text-decoration:none}
+.freeb.on{translate:-50% 0;opacity:1}
+@media(min-width:901px){.freeb{display:none}}
+/* survey progress */
+.prog{margin:0 0 26px;display:grid;gap:8px}
+.prog .bars{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.prog .bars i{height:8px;border-radius:99px;background:rgba(255,255,255,.18);transition:background .4s}
+.prog .bars i.on{background:var(--sun)}
+.prog b{font:700 clamp(20px,2vw,24px) Caveat,cursive;color:var(--sun)}
+
+.vhs{position:relative;container-type:inline-size;aspect-ratio:16/10;width:100%;max-width:560px;justify-self:center}
+.cas{position:absolute;right:0;top:12%;width:66%;height:76%;background:#2b3447;border-radius:10px;box-shadow:0 14px 26px rgba(46,68,102,.3);transition:transform .6s cubic-bezier(.2,.8,.2,1);z-index:1;padding:6% 6% 0 18%}
+.vhs:hover .cas{transform:translateX(9%)}
+.tlab{background:var(--butter);background-image:repeating-linear-gradient(transparent 0 17px,rgba(127,168,214,.5) 17px 18px);border-radius:4px;padding:6px 12px;height:46%;display:flex;flex-direction:column;justify-content:center;transform:rotate(-1deg)}
+.tlab .hand{font-size:clamp(16px,4.8cqi,26px);line-height:1;text-wrap:balance;color:var(--ink)}
+.tlab small{font:600 clamp(9px,1.9cqi,11px) Poppins;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:5px}
+.win{margin:7% auto 0;width:72%;height:30%;background:#1a1413;border-radius:8px;display:flex;justify-content:space-around;align-items:center;border:2px solid #4a3a37}
+.rl{width:27%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0 17%,transparent 18%),repeating-conic-gradient(#efe6d2 0 22deg,#bfb39d 22deg 60deg);box-shadow:0 0 0 3px #3b2e2c}
+.vhs:hover .rl{animation:spin 1.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sleeve{position:absolute;left:0;top:0;width:52%;height:100%;border-radius:8px;z-index:2;padding:7%;display:flex;flex-direction:column;gap:2px;box-shadow:0 16px 30px rgba(46,68,102,.25);color:var(--ink);transform:rotate(-2deg);background:var(--c);background-image:radial-gradient(rgba(255,255,255,.4) 1.5px,transparent 2px);background-size:14px 14px}
+.v0 .sleeve{--c:var(--blue)}.v1 .sleeve{--c:var(--sun)}.v2 .sleeve{--c:var(--sky)}.v3 .sleeve{--c:var(--butter)}
+.pill{align-self:flex-start;border:1.5px solid var(--ink);border-radius:999px;font:600 clamp(9px,1.9cqi,11px) Poppins;letter-spacing:.14em;padding:2px 9px;background:rgba(255,255,255,.45)}
+.sleeve .st{font-size:clamp(15px,4.4cqi,27px);line-height:1.05;margin-top:auto;text-wrap:balance}
+.by{font:clamp(19px,5cqi,30px)/1 Allura,cursive;margin-top:4px}
+.bands{height:9%;margin:6% -7% 0;background:linear-gradient(var(--ink) 0 30%,transparent 30% 42%,#fff 42% 70%,transparent 70% 80%,var(--ink) 80%)}
+.stk{position:absolute;pointer-events:none;transform:rotate(var(--r,0deg));filter:drop-shadow(0 3px 3px rgba(46,68,102,.22));z-index:3}
+.stk.f{animation:float 5s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+section,header,footer,.pkhead{position:relative}
+.vf{position:sticky;top:90px}
+.screen{position:relative;margin:0 auto;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 10px var(--butter),0 0 0 12px var(--gold),0 24px 50px rgba(0,0,0,.5);aspect-ratio:16/9;width:100%;transition:aspect-ratio .4s,width .4s}
+.screen{aspect-ratio:var(--ar,16/9)}
+.screen.v{aspect-ratio:9/16;width:min(100%,300px,calc(58svh*9/16))}
+.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:filter .4s}
+.screen.v video{object-fit:cover}
+.screen.tall{width:min(100%,300px,calc(58svh*9/16))}
+.ov{position:absolute;pointer-events:none;opacity:0;transition:opacity .35s}
+.screen .hook{top:8%;left:6%;right:6%;text-align:center;font:900 clamp(18px,2.6vw,30px)/1.05 Merriweather,serif;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.screen .cap{bottom:9%;left:8%;right:8%;text-align:center}
+.screen .cap span{display:inline;background:#fff;color:#111;font-weight:700;font-size:clamp(12px,1.4vw,15px);padding:3px 8px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.7}
+.screen .eq{bottom:10px;left:10px;display:flex;gap:3px;align-items:end;height:22px}
+.screen .eq i{width:4px;background:var(--butter);border-radius:2px;animation:eq .7s ease-in-out infinite alternate}
+.screen .eq i:nth-child(2){animation-delay:.15s}.screen .eq i:nth-child(3){animation-delay:.3s}.screen .eq i:nth-child(4){animation-delay:.45s}
+@keyframes eq{from{height:4px}to{height:22px}}
+.screen .trim{top:10px;right:10px;background:var(--butter);color:var(--ink);font:700 12px Poppins;padding:2px 10px;border-radius:999px}
+.screen .pop{top:38%;left:50%;transform:translate(-50%,-50%) rotate(-6deg);font:700 clamp(22px,3vw,34px) Caveat,cursive;color:var(--butter);text-shadow:0 2px 0 var(--ink)}
+.screen.o-motion .pop{animation:wobble 1.4s ease-in-out infinite}
+@keyframes wobble{50%{transform:translate(-50%,-56%) rotate(4deg) scale(1.08)}}
+.screen .cov{inset:0;border:6px solid var(--butter);display:grid;place-items:end start;padding:12px}
+.screen .cov b{background:var(--butter);color:var(--ink);font:600 11px Poppins;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px}
+.screen .tag{top:10px;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:6px;opacity:1}
+.screen.o-hook .hook,.screen.o-captions .cap,.screen.o-music .eq,.screen.o-trim .trim,.screen.o-motion .pop,.screen.o-cover .cov{opacity:1}
+.screen.g-clean.o-grade video{filter:brightness(1.06) saturate(1.08)}
+.screen.g-cinematic.o-grade video{filter:contrast(1.15) saturate(.85) brightness(.95)}
+.screen.g-fun.o-grade video{filter:saturate(1.45) brightness(1.05)}
+.screen.g-retro.o-grade video{filter:sepia(.45) contrast(1.1) saturate(1.1)}
+.screen.g-cinematic::before,.screen.g-cinematic::after{content:"";position:absolute;left:0;right:0;height:9%;background:#000;z-index:1}
+.screen.g-cinematic::before{top:0}.screen.g-cinematic::after{bottom:0}
+.screen.g-cinematic .cap span{background:none;color:#fff;font:italic 700 clamp(13px,1.6vw,17px) Merriweather,serif;text-shadow:0 1px 6px #000}
+.screen.g-fun .cap span{background:#ffe14d;font:700 clamp(16px,2vw,21px) Caveat,cursive}
+.screen.g-retro .cap span{background:none;color:#ffe9a8;font:400 clamp(14px,1.8vw,19px) Gloock,serif;text-transform:uppercase;text-shadow:0 2px 0 #000}
+.screen.g-retro .hook{font-family:Gloock,serif;font-weight:400;text-transform:uppercase}
+.screen .scan{inset:0;background:repeating-linear-gradient(rgba(0,0,0,.18) 0 1px,transparent 1px 3px);z-index:2}
+.screen.g-retro .scan{opacity:1}
+.vfnote{margin-top:22px;text-align:center;font-size:13px;color:#e3eaf5}
+.post{position:sticky;top:90px;display:grid;justify-items:center;gap:18px}
+.post .vf{position:static;width:100%}
+.how{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:h;width:100%;max-width:360px}
+.how li{counter-increment:h;display:flex;gap:12px;align-items:center;background:rgba(241,230,207,.08);border:1.5px dashed rgba(241,230,207,.4);border-radius:12px;padding:10px 14px;font-size:15px}
+.how li::before{content:counter(h);flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font:700 20px Caveat,cursive}
+.note2{font-size:13px;color:#e3eaf5;margin-top:6px}
+.burst{position:fixed;left:0;top:0;width:22px;z-index:61;pointer-events:none}
+.burst svg{display:block}
+.try{background:var(--wine2);color:var(--cream)}
+.try .sc{color:var(--butter)}
+.try h2{color:var(--cream);margin-top:6px}
+.try .intro{color:#eef2f8;margin-top:14px;max-width:40em}
+.tryg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(26px,4vw,56px);margin-top:40px;align-items:start}
+.step{margin-top:26px}
+.step .lab{font:600 13px Poppins;letter-spacing:.12em;text-transform:uppercase;color:var(--butter);margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(247,241,229,.5);font-size:14px;font-weight:500;cursor:pointer;transition:.2s}
+.chip input:checked+span{background:var(--butter);color:var(--wine2);border-color:var(--butter);font-weight:600}
+.chip input:focus-visible+span{outline:3px solid var(--sky2);outline-offset:2px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fields label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.fields .w{grid-column:1/-1}
+.fields input,.fields select,.fields textarea{font:16px Poppins,sans-serif;padding:10px 12px;border:1.5px solid rgba(247,241,229,.35);border-radius:10px;background:rgba(247,241,229,.08);color:var(--cream);min-height:46px}
+.fields select option{color:#111}
+.fields textarea{min-height:76px;resize:vertical}
+.fields ::placeholder{color:#b8a79b}
+.send{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.msg{margin-top:12px;font-size:14px;color:var(--butter);min-height:1.4em}
+.mail{margin-top:30px;display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;border-top:1px dashed rgba(247,241,229,.3);padding-top:22px;font-size:15px}
+.mail a{font:700 clamp(24px,2.6vw,32px) Caveat,cursive;color:var(--butter);text-decoration:none;overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+dialog{border:0;padding:0;border-radius:4px;max-width:min(1040px,94vw);width:100%;background:#fff;color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(28,42,68,.8)}
+.dlg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.player{background:#000;display:grid;place-items:center;max-height:86vh}
+.player video{width:100%;max-height:86vh;display:block}
+.nt{padding:30px;overflow:auto;max-height:86vh;background:repeating-linear-gradient(#fff 0 31px,#efe6d3 31px 32px);display:flex;flex-direction:column;gap:12px}
+.nt .hand{font-size:22px;color:var(--wine)}
+.nt h2{font-size:clamp(24px,2.6vw,30px)}
+.nt dt{font-weight:600;font-size:14px;color:var(--wine)}
+.nt dd{margin:0 0 8px;color:var(--mute);font-size:15px}
+.nt dl{margin:0}
+.close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:24px;font-weight:700;z-index:2;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+@media(max-width:900px){.hero .wrap,.about,.about .r,.feat .wrap,.dlg,.pk,.tryg{grid-template-columns:minmax(0,1fr)}.passwrap{order:-1;width:min(100%,440px)}.notes{grid-template-columns:repeat(2,minmax(0,1fr))}.pk:nth-child(even) .txt{order:0}.player video{max-height:60vh}.nt{max-height:none}.board{grid-template-columns:1fr 1fr}.board .phone{grid-column:1/-1;grid-row:1;justify-self:center}.col{gap:30px}.about .r .pol{max-width:300px;justify-self:center}.post{position:static}}
+@media(max-width:600px){.stk{scale:.7}.stk.h{display:none}html{scroll-padding-top:116px}nav .wrap{padding-bottom:6px}.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:22px;scrollbar-width:none}.links a{flex:none;font-size:14px}.notes{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.pc .hand{font-size:18px}.tb{font-size:20px;padding:8px 14px}.phones{gap:8px}.ph{border-radius:16px;padding:4px}.ph video{border-radius:12px}.fields{grid-template-columns:minmax(0,1fr)}.col{gap:26px}.fd{font-size:15px}.osd{font-size:10px}.rec{left:34px}.tc{right:34px}.sp{left:34px}.bat{right:34px}.hero{padding-top:64px}.frames{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stk.f,.vhs:hover .rl{animation:none}.pc,.pass,.rec b,.screen .eq i,.screen.o-motion .pop,.igbar .nx.go,.igbtn.go{animation:none}.hd.l{animation:none;left:22%}.hd.r{animation:none;right:18%}.igup .pb i{animation:none;width:100%}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="st" d="M12 0l3.1 8.6L24 9.2l-7 5.7 2.4 8.9L12 18.6 4.6 23.8 7 14.9 0 9.2l8.9-.6z" fill="currentColor"/>
+<g id="binderdef"><path d="M18 30 30 4h24l12 26" fill="none" stroke="#c9ced6" stroke-width="5" stroke-linejoin="round"/><rect x="6" y="26" width="72" height="26" rx="4" fill="#2a2a2e"/><rect x="6" y="26" width="72" height="8" rx="3" fill="#4a4a52"/></g>
+<g id="clipdef"><rect x="4" y="18" width="46" height="22" rx="3" fill="#8e98a6"/><path d="M14 18V8a13 13 0 0 1 26 0v10" fill="none" stroke="#b7bfca" stroke-width="4"/></g>
+<symbol id="s-star" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><path d="M24 3l6 14 15 1-11.5 10 3.5 15L24 35l-13 8 3.5-15L3 18l15-1z" fill="#E8C26A"/></g></symbol>
+<symbol id="s-spark" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><path d="M24 3c2 12 8 18 20 21-12 3-18 9-20 21-2-12-8-18-20-21 12-3 18-9 20-21z" fill="#7FA8D6"/></g></symbol>
+<symbol id="s-heart" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><path d="M24 42S5 30 5 17a9.5 9.5 0 0 1 19-3 9.5 9.5 0 0 1 19 3c0 13-19 25-19 25z" fill="#A8C6E7"/></g></symbol>
+<symbol id="s-sun" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><polygon points="46.0,24.0 39.9,28.3 43.1,35.0 35.7,35.7 35.0,43.1 28.3,39.9 24.0,46.0 19.7,39.9 13.0,43.1 12.3,35.7 4.9,35.0 8.1,28.3 2.0,24.0 8.1,19.7 4.9,13.0 12.3,12.3 13.0,4.9 19.7,8.1 24.0,2.0 28.3,8.1 35.0,4.9 35.7,12.3 43.1,13.0 39.9,19.7" fill="#E8C26A"/><circle cx="24" cy="24" r="12.5" fill="#FCE9B4"/></g></symbol>
+<symbol id="s-moon" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><path d="M31 4a20.5 20.5 0 1 0 13 31A16.5 16.5 0 1 1 31 4z" fill="#C1DBE8"/></g></symbol>
+<symbol id="s-cloud" viewBox="0 0 48 48"><path d="M13 38h23a9 9 0 0 0 0-18 12 12 0 0 0-23-3 10.5 10.5 0 0 0 0 21z" fill="#fff" stroke="#A8C6E7" stroke-width="2.5"/></symbol>
+<symbol id="s-bow" viewBox="0 0 48 48"><g stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"><path d="M24 22C14 9 3 13 5 22s14 7 19 0zM24 22c10-13 21-9 19 0s-14 7-19 0zM22 24l-7 18 6-2 3 4zM26 24l7 18-6-2-3 4z" fill="#A8C6E7"/><circle cx="24" cy="23" r="4.5" fill="#7FA8D6"/></g></symbol>
+<symbol id="i-like" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z" fill="currentColor"/></symbol>
+<symbol id="i-cmt" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 4v-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M3 11l18-8-6 18-3-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">Sole<i>Lune</i></a>
+  <div class="links"><a href="#about" data-t="nAbout">About us</a><a href="#work" data-t="nWork">Our work</a><a href="#packages" data-t="nPk">Packages</a><a href="#try" data-t="nTry">Try us</a></div>
+  <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="osd" aria-hidden="true"><i></i><i></i><i></i><i></i>
+    <span class="rec"><b></b>REC</span>
+    <span class="sp">SP ▶ PLAY</span><span class="bat"><svg viewBox="0 0 30 14"><rect x="1" y="1" width="25" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="27" y="4" width="2" height="6" fill="currentColor"/><rect x="4" y="4" width="6" height="6" fill="currentColor"/><rect x="11" y="4" width="6" height="6" fill="currentColor"/><rect x="18" y="4" width="5" height="6" fill="currentColor"/></svg></span>
+  </div>
+  <div class="wrap">
+    <div>
+      <span class="kick" data-t="kick">hi, we're Sole Lune</span>
+      <h1 data-t="h1">Real stories. Creative edits. Videos that connect.</h1>
+      <p class="sub" data-t="sub">We edit videos and plan content around what your customers are really looking for. Scroll-worthy stories that help your brand connect with people in a more personal way.</p>
+      <div class="ctas"><a class="btn cream" href="#work" data-t="c1">Explore our work</a><a class="btn ghost" href="#try" data-t="c2">Get a free sample edit</a></div>
+    </div>
+    <div class="passwrap">
+      <svg class="binder" viewBox="0 0 84 54" aria-hidden="true"><use href="#binderdef"/></svg>
+      <div class="pass">
+        <svg class="star" style="--s:30px;left:-10px;top:24%" viewBox="0 0 24 24"><use href="#st"/></svg>
+        <svg class="star" style="--s:22px;right:40%;bottom:24%" viewBox="0 0 24 24"><use href="#st"/></svg>
+        <div class="pin">
+          <div><span class="caps t1" data-t="pass1">Creative portfolio</span><span class="nm">Sole Lune</span><span class="tg" data-t="pass2">video · content · strategy</span></div>
+          <div class="photo"><img src="web/us.jpg" alt="The two founders of Sole Lune" data-ta="altTeam" width="700" height="700"><span class="hand" data-t="polCap">creative mode on</span></div>
+        </div>
+        <div class="bar"><span class="code" aria-hidden="true"></span><small>SL · 2026</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band why grid"><div class="wrap">
+  <div class="whyhead"><h2 data-t="wyT">Why work with Sole Lune?</h2><p data-t="wyP">Our creative approach: people + storytelling + visuals</p></div>
+  <div class="notes" id="notes"></div>
+</div></section>
+
+<section class="about" id="about">
+  <div class="l">
+    <span class="sc" data-t="abS">Hey, we're Sole Lune</span>
+    <p data-t="a1">We're a small creative studio that makes content around what your customers are really looking for. We listen first, then we edit stories people recognise themselves in.</p>
+    <p data-t="a2">Video is our heart, and our background in digital marketing means every piece is planned to work where it will be posted, not only to look good.</p>
+    <div class="svc" id="svc"></div>
+    <svg class="star" style="--s:34px;right:8%;bottom:10%" viewBox="0 0 24 24"><use href="#st"/></svg>
+  </div>
+  <div class="r grid b">
+    <div class="pol"><svg class="clip" style="position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:54px" viewBox="0 0 54 44" aria-hidden="true"><use href="#clipdef"/></svg><span class="phw"><img src="web/us2.jpg" alt="The two founders of Sole Lune" data-ta="altTeam" width="810" height="1080" loading="lazy"><svg class="cover-stk" viewBox="0 0 48 48" aria-hidden="true"><use href="#s-heart"/></svg></span><span class="hand" data-t="pol2">just making cute stuff for the internet</span></div>
+    <div class="card"><h3 data-t="cdT">Studio profile</h3><dl id="profile"></dl></div>
+  </div>
+</section>
+
+<section class="band stripes styles" id="styles"><div class="wrap">
+  <h2 data-t="stT">Our video styles</h2>
+  <p class="lead" data-t="stP">Pick a folder and watch us post it, from the raw clip to the finished reel.</p>
+  <div class="board">
+    <div class="col lft" id="colL"></div>
+    <div class="phone"><div class="scr" id="igs" aria-live="polite"></div></div>
+    <div class="col rgt" id="colR"></div>
+  </div>
+  <a class="seeall" href="#work" id="seeall"></a>
+</div></section>
+
+<section class="band feat grid b"><div class="wrap">
+  <div><h2 data-t="fT">Featured concepts</h2><dl id="featdl"></dl></div>
+  <div class="phones" id="phones"></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="workhead"><div><span class="sc" data-t="wS">our work</span><h2 data-t="wT">Pick a folder</h2></div><p data-t="wP">Hover a polaroid to preview it and click to watch it with our editing notes. Most are concepts; the ones tagged client project were made for a client.</p></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="tray" role="tabpanel" id="tray"></div>
+</div></section>
+
+<section id="packages">
+  <div class="stripes pkhead"><h2 data-t="pT">Packages made around your ideas</h2><br><p data-t="pP">Every project is a chance to tell a story. Pick your tape.</p></div>
+  <div class="band" style="padding-top:10px"><div class="wrap" id="pks"></div></div>
+</section>
+
+<section class="band try" id="try"><div class="wrap">
+  <span class="sc" data-t="tS">try us first</span>
+  <h2 data-t="tT">Send us a raw clip. We'll send you a sample.</h2>
+  <p class="intro" data-t="tP">Curious how your content would look if we took care of it? Answer a little survey, share a clip you filmed, and we'll edit a free sample and send it to your inbox so you can decide.</p>
+  <div class="tryg">
+    <div class="post"><div class="vf">
+      <div class="screen g-clean o-captions o-hook" id="screen">
+        <video id="raw" src="web/choose.mp4" muted loop playsinline autoplay></video>
+        <span class="ov tag" id="rawtag" data-t="demo">example clip</span>
+        <span class="ov eq"><i></i><i></i><i></i><i></i></span>
+        <span class="ov trim">0:15</span>
+        <span class="ov pop" data-t="pvPop">new!</span>
+        <span class="ov cov"><b data-t="pvCov">cover</b></span>
+        <span class="ov scan"></span>
+      </div>
+      <p class="vfnote" data-t="vfN">Tap the options and see the example change. We'll do the same with your clip.</p>
+    </div><ol class="how"><li data-t="hw1">Answer the little survey</li><li data-t="hw2">Share your raw clip</li><li data-t="hw3">We email you a sample edit</li></ol></div>
+    <form id="req" autocomplete="on">
+      <div class="prog" aria-live="polite"><div class="bars"><i></i><i></i><i></i></div><b id="pgt">3 quick steps, about 2 minutes</b></div>
+      <div class="step" style="margin-top:0"><span class="lab" data-t="s1">1 · About you</span>
+        <div class="fields">
+          <label><span data-t="fName">Your name or brand</span><input id="f-name" autocomplete="name"></label>
+          <label><span data-t="fHandle">Your @ or website</span><input id="f-handle"></label>
+          <label class="w"><span data-t="fEmail">Your email</span><input id="f-email" type="email" autocomplete="email"></label>
+        </div></div>
+      <div class="step"><span class="lab" data-t="s2">2 · Your clip</span>
+        <div class="fields"><label class="w"><span data-t="fLink">Link to your raw clip (Drive, WeTransfer, Dropbox)</span><input id="f-link" type="url" inputmode="url" placeholder="https://"></label></div>
+        <p class="note2" data-t="linkN">No link? Attach the video to the email that opens when you send your request.</p>
+        <span class="lab" style="margin-top:16px" data-t="platL">Where will you post it?</span><div class="chips" id="plats"></div></div>
+      <div class="step"><span class="lab" data-t="s4">3 · What should we do with it?</span><div class="chips" id="opts"></div>
+        <span class="lab" style="margin-top:16px" data-t="s3">Pick a vibe</span><div class="chips" id="vibes"></div>
+        <div class="fields" style="margin-top:16px"><label><span data-t="fNeed">What you need</span><select id="f-need"></select></label><label><span data-t="fGoal">What should this video achieve?</span><input id="f-goal"></label><label class="w"><span data-t="fNotes">Anything else we should know?</span><textarea id="f-notes"></textarea></label></div></div>
+      <div class="send"><a class="btn cream" id="mailto" href="#" data-t="sendB">Send my request</a><button class="btn ghost" type="submit" id="copy" data-t="copy">Copy my request</button></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="mail" id="contact"><span data-t="kTo">Prefer to just talk? Write to us at</span><a href="mailto:hola@solelune.site">hola@solelune.site</a></div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap"><span>© 2026 Sole Lune</span><span data-t="fN">Most projects are self-initiated concepts made to show our style; the content marketing videos were made for a client.</span></div></footer>
+<a class="freeb" id="freeb" href="#try" data-t="freeB">✦ Free sample edit</a>
+
+
+<dialog id="dlg"><button class="close" id="x" aria-label="Close" data-ta="close">×</button><div class="dlg">
+  <div class="player"><video id="pv" controls playsinline preload="metadata"></video></div>
+  <div class="nt" id="note"></div>
+</div></dialog>
+
+<script>
+{
+const EMAIL="hola@solelune.site";
+const T={
+en:{altTeam:"The two founders of Sole Lune",close:"Close",nAbout:"About us",nWork:"Our work",nPk:"Packages",nTry:"Try us",kick:"hi, we're Sole Lune",h1:"Real stories. Creative edits. Videos that connect.",sub:"We edit videos and plan content around what your customers are really looking for. Scroll-worthy stories that help your brand connect with people in a more personal way.",c1:"Explore our work",c2:"Get a free sample edit",freeB:"✦ Free sample edit",pg0:"3 quick steps, about 2 minutes",pg1:"1 of 3 done, nice start!",pg2:"2 of 3 done, almost there!",pg3:"All set! Send it and we'll get to work",pass1:"Creative portfolio",pass2:"video · content · strategy",polCap:"creative mode on",wyT:"Why work with Sole Lune?",wyP:"Our creative approach: people + storytelling + visuals",abS:"Hey, we're Sole Lune",a1:"We're a small creative studio that makes content around what your customers are really looking for. We listen first, then we edit stories people recognise themselves in.",a2:"Video is our heart, and our background in digital marketing means every piece is planned to work where it will be posted, not only to look good.",pol2:"just making cute stuff for the internet",cdT:"Studio profile",stT:"Our video styles",stP:"Pick a folder and watch us post it, from the raw clip to the finished reel.",fT:"Featured concepts",wS:"our work",wT:"Pick a folder",wP:"Hover a polaroid to preview it and click to watch it with our editing notes. Most are concepts; the ones tagged client project were made for a client.",pT:"Packages made around your ideas",pP:"Every project is a chance to tell a story. Pick your tape.",tS:"try us first",tT:"Send us a raw clip. We'll send you a sample.",tP:"Curious how your content would look if we took care of it? Answer a little survey, share a clip you filmed, and we'll edit a free sample and send it to your inbox so you can decide.",hw1:"Answer the little survey",hw2:"Share your raw clip",hw3:"We email you a sample edit",s1:"1 · About you",linkN:"No link? Attach the video to the email that opens when you send your request.",platL:"Where will you post it?",fGoal:"What should this video achieve?",rPlat:"Posting on",rGoal:"Goal",plats:["Instagram","TikTok","YouTube","Facebook","Other"],sent:"Request ready! Your email app should open now with everything filled in. If it doesn't, write to "+EMAIL+".",demo:"example clip",pvHook:"wait for the end…",pvCap:"this is how your captions will look",pvPop:"new!",pvCov:"cover",vfN:"Tap the options and see the example change. We'll do the same with your clip.",dropB:"1 · Drop your raw clip here",dropS:"or tap to choose a video from your phone or computer",s2:"2 · Your clip",s3:"Pick a vibe",s4:"3 · What should we do with it?",fName:"Your name or brand",fHandle:"Your @ or website",fEmail:"Your email",fNeed:"What you need",fLink:"Link to your raw clip (Drive, WeTransfer, Dropbox)",fNotes:"Anything else we should know?",sendB:"Send my request",copy:"Copy my request",copied:"Copied! Paste it into an email to "+EMAIL+".",copyFail:"Couldn't copy. Write to "+EMAIL+" with the details above.",kTo:"Prefer to just talk? Write to us at",fN:"Most projects are self-initiated concepts made to show our style; the content marketing videos were made for a client.",concept:"concept",client:"client project",aud:"Who it's for",goal:"Goal",choices:"Editing decisions",fmt:"Format",ask:"Ask for a quote",videos:"videos",note:"editing notes",pkg:"Package",seeall:"See all {n} videos in {c} →",notSure:"Not sure yet",subj:"Sample request",hello:"Hi Sole Lune! I'd love a sample edit.",rName:"Name/brand",rHandle:"@ / website",rEmail:"Email",rNeed:"I need",rLink:"Raw clip",rOpts:"Please do",rVibe:"Vibe",rNotes:"Notes",rFile:"Clip I previewed",
+opts:[["captions","Captions"],["hook","Hook title"],["grade","Colour grade"],["music","Music & beat cuts"],["vertical","Make it vertical 9:16"],["motion","Animated text"],["trim","Trim to 15–30 s"],["cover","Cover / thumbnail"]],
+vibes:[["clean","Clean"],["cinematic","Cinematic"],["fun","Fun"],["retro","Retro"]],
+notes:[["Human","Real people and real moments, edited so your audience sees themselves."],["Aesthetic","Polished visuals with a look that feels like your brand."],["Versatile","Editing, motion graphics, content and strategy under one roof."],["Made to post","Hooks, captions and sizes ready for Reels, TikTok and YouTube."]],
+svc:["Video editing","Motion graphics","Content marketing","Content strategy"],
+prof:[["Services","Video editing, motion graphics, content marketing, content strategy"],["Video styles","Daily life, motion graphics, influencer, brand"],["Formats","9:16, 4:5, 1:1 and 16:9"],["Languages","English and Spanish"],["Tools","Premiere Pro, CapCut, After Effects, DaVinci Resolve, Remotion"],["Works with","Creators, small brands and events"],["Availability","Remote, worldwide"]],
+feat:[["Concept","Three short videos, three different moods: a quote reel, a holiday ballet and a photo memory."],["What we did","Pacing, kinetic text, captions, colour and music sync."],["Format","Vertical 9:16 for Reels and TikTok"]],
+ig:{newReel:"New reel",edit:"Edit",next:"Next",tools:["Aa Text","♫ Audio","◐ Colour","✂ Trim"],capt:"captions on",tag:"Tag people",loc:"Add location",aud:"Audience",share:"Share",posting:"Sharing your reel…",posted:"Your reel is live",again:"↺ Post another",like:"Like",cmt:"Comment",send:"Send",caps:{daily:"real moments, edited with love ✨ #dailylife",motion:"ideas that move. literally. #motiongraphics",influencer:"choose who chooses you 🤍 #creator",marketing:"no website? let's fix that. #smallbusiness"}}},
+es:{altTeam:"Las dos fundadoras de Sole Lune",close:"Cerrar",nAbout:"Nosotras",nWork:"Trabajos",nPk:"Paquetes",nTry:"Pruébanos",kick:"hola, somos Sole Lune",h1:"Historias reales. Ediciones creativas. Videos que conectan.",sub:"Editamos videos y planificamos contenido según lo que tus clientes realmente buscan. Historias que detienen el scroll y ayudan a tu marca a conectar con la gente de una forma más personal.",c1:"Ver trabajos",c2:"Pide una edición de muestra gratis",freeB:"✦ Muestra gratis",pg0:"3 pasos rápidos, unos 2 minutos",pg1:"1 de 3 listo, ¡buen comienzo!",pg2:"2 de 3 listos, ¡casi!",pg3:"¡Todo listo! Envíalo y nos ponemos manos a la obra",pass1:"Portafolio creativo",pass2:"video · contenido · estrategia",polCap:"modo creativo",wyT:"¿Por qué trabajar con Sole Lune?",wyP:"Nuestro enfoque creativo: personas + storytelling + visuales",abS:"Hola, somos Sole Lune",a1:"Somos un estudio creativo pequeño que hace contenido según lo que tus clientes realmente buscan. Primero escuchamos y después editamos historias en las que la gente se reconoce.",a2:"El video es nuestro corazón, y venir del marketing digital hace que cada pieza esté pensada para funcionar donde se va a publicar, no solo para verse bonita.",pol2:"haciendo cosas bonitas para internet",cdT:"Perfil del estudio",stT:"Nuestros estilos de video",stP:"Elige una carpeta y míranos publicarlo, del clip en bruto al reel terminado.",fT:"Conceptos destacados",wS:"nuestro trabajo",wT:"Elige una carpeta",wP:"Pasa el cursor sobre una polaroid para ver un adelanto y haz clic para verla con nuestras notas de edición. La mayoría son conceptos; las marcadas «para un cliente» se hicieron para un cliente.",pT:"Paquetes hechos para tus ideas",pP:"Cada proyecto es una oportunidad para contar una historia. Elige tu cinta.",tS:"pruébanos primero",tT:"Envíanos un clip en bruto. Te enviamos una muestra.",tP:"¿Te da curiosidad cómo se vería tu contenido si nos encargamos nosotras? Responde una pequeña encuesta, compártenos un clip que grabaste y editamos una muestra gratis que te llega al correo para que decidas.",hw1:"Responde la pequeña encuesta",hw2:"Compártenos tu clip",hw3:"Te enviamos una edición de muestra",s1:"1 · Sobre ti",linkN:"¿Sin link? Adjunta el video al correo que se abre cuando envías tu solicitud.",platL:"¿Dónde lo vas a publicar?",fGoal:"¿Qué quieres lograr con este video?",rPlat:"Publicar en",rGoal:"Objetivo",plats:["Instagram","TikTok","YouTube","Facebook","Otro"],sent:"¡Solicitud lista! Tu app de correo debería abrirse con todo listo. Si no, escríbenos a "+EMAIL+".",demo:"clip de ejemplo",pvHook:"espera al final…",pvCap:"así se verán tus subtítulos",pvPop:"¡nuevo!",pvCov:"portada",vfN:"Toca las opciones y mira cómo cambia el ejemplo. Haremos lo mismo con tu clip.",dropB:"1 · Suelta tu clip aquí",dropS:"o toca para elegir un video de tu teléfono o computadora",s2:"2 · Tu clip",s3:"Elige un estilo",s4:"3 · ¿Qué hacemos con él?",fName:"Tu nombre o marca",fHandle:"Tu @ o sitio web",fEmail:"Tu correo",fNeed:"Qué necesitas",fLink:"Link de tu clip (Drive, WeTransfer, Dropbox)",fNotes:"¿Algo más que debamos saber?",sendB:"Enviar mi solicitud",copy:"Copiar mi solicitud",copied:"¡Copiado! Pégalo en un correo a "+EMAIL+".",copyFail:"No se pudo copiar. Escríbenos a "+EMAIL+" con estos datos.",kTo:"¿Prefieres hablar directo? Escríbenos a",fN:"La mayoría son conceptos propios hechos para mostrar nuestro estilo; los videos de marketing de contenidos se hicieron para un cliente.",concept:"concepto",client:"para un cliente",aud:"Para quién es",goal:"Objetivo",choices:"Decisiones de edición",fmt:"Formato",ask:"Pide una cotización",videos:"videos",note:"notas de edición",pkg:"Paquete",seeall:"Ver los {n} videos de {c} →",notSure:"Aún no lo sé",subj:"Solicitud de muestra",hello:"¡Hola Sole Lune! Me encantaría una edición de muestra.",rName:"Nombre/marca",rHandle:"@ / web",rEmail:"Correo",rNeed:"Necesito",rLink:"Clip en bruto",rOpts:"Por favor hagan",rVibe:"Estilo",rNotes:"Notas",rFile:"Clip que previsualicé",
+opts:[["captions","Subtítulos"],["hook","Título gancho"],["grade","Color"],["music","Música y cortes al ritmo"],["vertical","Formato vertical 9:16"],["motion","Texto animado"],["trim","Recortar a 15–30 s"],["cover","Portada / miniatura"]],
+vibes:[["clean","Limpio"],["cinematic","Cinematográfico"],["fun","Divertido"],["retro","Retro"]],
+notes:[["Humano","Personas y momentos reales, editados para que tu audiencia se vea reflejada."],["Estético","Visuales cuidados, con un look que se siente como tu marca."],["Versátil","Edición, motion graphics, contenido y estrategia en un solo lugar."],["Listo para publicar","Ganchos, subtítulos y tamaños listos para Reels, TikTok y YouTube."]],
+svc:["Edición de video","Motion graphics","Marketing de contenidos","Estrategia de contenido"],
+prof:[["Servicios","Edición de video, motion graphics, marketing de contenidos, estrategia de contenido"],["Estilos","Día a día, motion graphics, influencer, marca"],["Formatos","9:16, 4:5, 1:1 y 16:9"],["Idiomas","Inglés y español"],["Herramientas","Premiere Pro, CapCut, After Effects, DaVinci Resolve, Remotion"],["Trabajamos con","Creadoras, marcas pequeñas y eventos"],["Disponibilidad","Remoto, en todo el mundo"]],
+feat:[["Concepto","Tres videos cortos, tres emociones: un reel de frases, un ballet navideño y un recuerdo en fotos."],["Qué hicimos","Ritmo, texto animado, subtítulos, color y sincronía con la música."],["Formato","Vertical 9:16 para Reels y TikTok"]],
+ig:{newReel:"Nuevo reel",edit:"Editar",next:"Siguiente",tools:["Aa Texto","♫ Audio","◐ Color","✂ Cortar"],capt:"subtítulos listos",tag:"Etiquetar personas",loc:"Agregar ubicación",aud:"Audiencia",share:"Compartir",posting:"Compartiendo tu reel…",posted:"Tu reel ya está publicado",again:"↺ Publicar otro",like:"Me gusta",cmt:"Comentar",send:"Enviar",caps:{daily:"momentos reales, editados con cariño ✨ #díaadía",motion:"ideas que se mueven. literal. #motiongraphics",influencer:"elige a quien te elige 🤍 #creadora",marketing:"¿sin sitio web? lo arreglamos. #negocio"}}}};
+const CATS=[["daily",["Daily life","Día a día"],["Vlogs, events and real moments","Vlogs, eventos y momentos reales"]],["motion",["Motion graphics","Motion graphics"],["Animated type, explainers and stories","Texto animado, explicativos e historias"]],["influencer",["Influencer","Influencer"],["Personal, UGC and creator content","Contenido personal, UGC y de creadoras"]],["marketing",["Content marketing","Marketing de contenidos"],["Ads and brand videos that bring customers","Anuncios y videos de marca que traen clientes"]]];
+const CAT={boca:"motion",leones:"motion",tintaslara:"motion",maslow:"motion",workflows:"motion",astro:"motion",kinetic:"motion",caracasfc:"daily",theatre:"daily",nutcracker:"daily",piragua:"daily",memories:"influencer",ipad:"influencer",cinematic:"influencer",choose:"influencer",sitioweb:"marketing",tapcsmkt:"marketing",excel:"marketing",services:"marketing",realestate:"marketing",tools:"marketing",potential:"marketing"};
+const W=[
+{id:"piragua",cat:"life",len:65,cap:["road trip","de viaje"],en:["Visit Piragua: travel reel series","Travellers looking for nearby weekend trips","Build a recognisable series for our own channel","Bold yellow titles over landscapes so the series is easy to recognise. Personal voice and handwritten-style captions.","Series of 5 reels · 9:16"],es:["Visita Piragua: serie de reels de viaje","Viajeros que buscan escapadas de fin de semana cerca","Crear una serie reconocible para nuestro propio canal","Títulos amarillos sobre paisajes para que la serie se reconozca. Voz personal y subtítulos estilo manuscrito.","Serie de 5 reels · 9:16"]},
+{id:"nutcracker",cat:"daily",len:30,en:["Finally, it's Nutcracker season","Families and dance lovers looking for holiday plans","Capture the feeling of a holiday ballet in under 30 seconds","Wide shots of each act so the stage changes tell the story. Cuts timed to Tchaikovsky's music. Soft serif caption kept small so the set and costumes lead.","30 s · 9:16"],es:["Por fin, temporada de Cascanueces","Familias y amantes de la danza buscando planes navideños","Capturar la emoción de un ballet navideño en menos de 30 segundos","Planos abiertos de cada acto para que los cambios de escenario cuenten la historia. Cortes al ritmo de la música de Chaikovski. Subtítulo en serif pequeño para que el escenario y el vestuario sean protagonistas.","30 s · 9:16"]},
+{id:"theatre",cat:"events",len:16,cap:["opening night","noche de estreno"],en:["Theatre night: is this all real?","Families and fans who missed the show","Bring the magic of a live performance to people who weren't in the room","Stage moments cut to the dialogue. Bold text that builds the question word by word. Warm stage lights kept in the grade for a cinematic feel.","16 s · 9:16"],es:["Noche de teatro: ¿todo esto es real?","Familias y fans que no pudieron ir a la función","Llevar la magia de una función en vivo a quienes no estuvieron en la sala","Momentos del escenario cortados al ritmo del diálogo. Texto en negrita que arma la pregunta palabra por palabra. Las luces cálidas del escenario se mantienen en el color para un look de cine.","16 s · 9:16"]},
+{id:"caracasfc",cat:"sports",len:17,cap:["goal!","¡gol!"],en:["Caracas FC: semifinal goal","Club followers watching on their phones","Deliver the goal moment fast, ready to post minutes after the match","Vertical reframe of the broadcast that keeps the ball in frame. HD upscale for a clean image. Replay pacing with a clear build and release. Also cut as a full horizontal broadcast version.","17 s · 9:16 and 16:9"],es:["Caracas FC: gol de semifinal","Seguidores del club que ven el partido en el teléfono","Entregar el momento del gol rápido, listo para publicar minutos después del partido","Reencuadre vertical de la transmisión siguiendo el balón. Mejora a HD para una imagen limpia. Ritmo de repetición con tensión y descarga. También editado en versión horizontal completa.","17 s · 9:16 y 16:9"]},
+{id:"boca",cat:"sports",len:59,cap:["game day","día de juego"],en:["Boca Juniors: a way of life","Boca fans across generations, at home and abroad","Turn more than a century of club history into one emotional minute that fans want to share","Archive photos with paper texture and slow push-ins. Condensed headlines that land on the beat. Blue-and-gold colour throughout. Cuts paced to the narration, building to the stadium crowd.","59 s · 16:9 and 9:16"],es:["Boca Juniors: una forma de vivir","Hinchas de Boca de todas las generaciones, en Argentina y afuera","Convertir más de un siglo de historia del club en un minuto emotivo que los hinchas quieran compartir","Fotos de archivo con textura de papel y acercamientos lentos. Titulares condensados que caen en el beat. Color azul y oro. Cortes al ritmo de la narración, hasta llegar a la tribuna.","59 s · 16:9 y 9:16"]},
+{id:"leones",cat:"sports",len:99,cap:["the fans","la afición"],en:["Leones del Caracas: the fan's story","Caracas baseball fans who live every game","Celebrate what it means to be a fan, beyond the scoreboard","Black-and-white archive opening that blooms into stadium colour. Big kinetic words for each idea. The team's flag and diamond as recurring graphics. Music that builds to the closing line.","99 s · 16:9 and 9:16"],es:["Leones del Caracas: la historia del fanático","Fanáticos del béisbol caraquista que viven cada juego","Celebrar lo que significa ser fanático, más allá del marcador","Apertura con archivo en blanco y negro que pasa al color del estadio. Palabras grandes y animadas para cada idea. La bandera y el diamante como gráficos recurrentes. Música que crece hasta la frase final.","99 s · 16:9 y 9:16"]},
+{id:"maslow",cat:"edu",len:89,cap:["learn it","apréndelo"],en:["Maslow's pyramid in 90 seconds","Psychology students and curious viewers","Make a classic theory easy to remember","The pyramid builds level by level as the voice explains it. Word-by-word captions synced to the narration. A warm, minimal palette so nothing competes with the idea.","89 s · 16:9 and 9:16"],es:["La pirámide de Maslow en 90 segundos","Estudiantes de psicología y público curioso","Que una teoría clásica sea fácil de recordar","La pirámide se construye nivel por nivel mientras la voz la explica. Subtítulos palabra por palabra sincronizados con la narración. Paleta cálida y mínima para que nada compita con la idea.","89 s · 16:9 y 9:16"]},
+{id:"tintaslara",cat:"brand",len:94,cap:["small biz","negocio local"],en:["Tintas Lara: how to order online","Store customers used to ordering by WhatsApp","Move orders to the new website by showing it only takes four easy steps","Phone mockups with the real site screens. Four numbered steps with a progress bar. Payment discounts as the hook of step four. Friendly voiceover and a pastel palette from the brand.","94 s · 9:16 with voiceover"],es:["Tintas Lara: cómo hacer tu pedido","Clientes de la tienda acostumbrados a pedir por WhatsApp","Llevar los pedidos a la nueva web mostrando que son solo cuatro pasos fáciles","Mockups de teléfono con las pantallas reales de la web. Cuatro pasos numerados con barra de progreso. Los descuentos por método de pago como gancho del paso cuatro. Voz en off cercana y paleta pastel de la marca.","94 s · 9:16 con voz en off"]},
+{id:"workflows",cat:"edu",len:65,cap:["work smart","trabaja mejor"],en:["AI workflows for marketers","Marketing professionals juggling many clients","Show how to organise client work with AI in one minute","Interface mockups animated step by step. Captions with the key word in bold. A dark, focused look that feels like a work tool.","65 s · 16:9 and 9:16"],es:["Flujos de trabajo con IA para marketing","Profesionales de marketing con muchos clientes","Mostrar cómo organizar el trabajo de cada cliente con IA en un minuto","Mockups de interfaz animados paso a paso. Subtítulos con la palabra clave en negrita. Estética oscura y enfocada, como una herramienta de trabajo.","65 s · 16:9 y 9:16"]},
+{id:"astro",cat:"edu",len:60,cap:["how to","paso a paso"],en:["Build your site with Astro and Claude Code","Business owners and beginners who want their own website","Turn a technical setup into four steps anyone can follow","Numbered steps with a progress track. Terminal and browser mockups side by side. A deep blue palette that stays readable on small screens.","60 s · 16:9"],es:["Crea tu web con Astro y Claude Code","Emprendedores y principiantes que quieren su propia web","Convertir una instalación técnica en cuatro pasos que cualquiera puede seguir","Pasos numerados con barra de progreso. Terminal y navegador lado a lado. Paleta azul profundo que se lee bien en pantallas pequeñas.","60 s · 16:9"]},
+{id:"kinetic",cat:"edu",len:40,cap:["just words","solo palabras"],en:["Kinetic text: the forwarded link","Professionals who learn from short explainers","Tell a story using only words on screen","Words appear one by one with a soft blur. One accent colour marks the important words. Lots of empty space so the reading feels calm.","40 s · 16:9"],es:["Texto animado: el link reenviado","Profesionales que aprenden con explicaciones cortas","Contar una historia solo con palabras en pantalla","Las palabras aparecen una a una con desenfoque suave. Un color de acento marca las palabras importantes. Mucho espacio vacío para que la lectura sea tranquila.","40 s · 16:9"]},
+{id:"choose",cat:"influencer",len:11,en:["Choose who chooses you","Young women who follow personal, reflective creators","Turn a simple driving clip into a message people save and share","Everyday footage from the driver's seat. Words revealed one at a time, switching between video and cream cards. Serif and script type mixed for emphasis on the key words.","11 s · 9:16"],es:["Elige a quien te elige","Mujeres jóvenes que siguen a creadoras personales y reflexivas","Convertir un clip manejando en un mensaje que la gente guarde y comparta","Imágenes cotidianas desde el asiento del conductor. Palabras que aparecen una a una, alternando entre video y tarjetas crema. Mezcla de serif y script para destacar las palabras clave.","11 s · 9:16"]},
+{id:"memories",cat:"life",len:23,cap:["memories","recuerdos"],en:["Documenting her smile","Family and friends on Instagram","Turn old printed photos into a moving tribute","Photo prints falling into frame on a stone background. Handwritten text over the memories. Music-led pacing with room to breathe.","23 s · 9:16"],es:["Documentando su sonrisa","Familia y amigos en Instagram","Convertir fotos impresas antiguas en un homenaje emotivo","Fotos impresas que caen sobre un fondo de piedra. Texto manuscrito sobre los recuerdos. Ritmo guiado por la música, con espacio para respirar.","23 s · 9:16"]},
+{id:"cinematic",cat:"life",len:31,cap:["the mood","la atmósfera"],en:["You don't have a time problem","People who feel stuck and scroll at night","Stop the scroll with mood and one honest question","AI-generated black-and-white scenes with slow push-ins. Minimal subtitles above and below the image. Silence and a low drone instead of upbeat music.","31 s · 9:16"],es:["No tienes un problema de tiempo","Personas que se sienten estancadas y hacen scroll de noche","Detener el scroll con atmósfera y una pregunta honesta","Escenas en blanco y negro generadas con IA y acercamientos lentos. Subtítulos mínimos arriba y abajo de la imagen. Silencio y un sonido grave en lugar de música alegre.","31 s · 9:16"]},
+{id:"ipad",cat:"life",len:27,cap:["new toy","novedad"],en:["Unboxing: tablet setup","Tech buyers comparing devices","Show the device in use, not just in the box","Hands-only framing, quick reveal of the screen and stickers. Cuts timed to taps and swipes so the edit feels interactive.","27 s · 9:16 UGC style"],es:["Unboxing: tablet","Compradores de tecnología comparando dispositivos","Mostrar el dispositivo en uso, no solo en la caja","Plano solo de manos, revelación rápida de la pantalla y los stickers. Cortes sincronizados con toques y deslizamientos para que la edición se sienta interactiva.","27 s · 9:16 estilo UGC"]},
+{id:"sitioweb",cat:"brand",len:23,cap:["the hook","el gancho"],en:["If your business has no website","Small business owners with no web presence","Get owners to book a free diagnosis call","A fake 404 error as the hook. Heavy condensed type cut on every beat. One idea per frame, then a clean end card with the call to action.","23 s · 9:16"],es:["Si tu negocio no tiene sitio web","Dueños de pequeños negocios sin presencia web","Que agenden una llamada de diagnóstico gratuita","Un error 404 falso como gancho. Tipografía condensada que cambia en cada beat. Una idea por cuadro y un cierre limpio con la llamada a la acción.","23 s · 9:16"]},
+{id:"tapcsmkt",cat:"brand",len:27,cap:["results","resultados"],en:["Marketing that works","Business owners tired of posting without results","Show marketing as numbers that grow, not just pretty posts","Animated dashboard mockups and a rising chart as proof points. Product shots in device frames. Calm pacing with one highlighted word per line.","27 s · 9:16"],es:["Marketing que funciona","Dueños de negocio cansados de publicar sin resultados","Mostrar el marketing como números que crecen, no solo posts bonitos","Mockups de dashboards animados y una gráfica en subida como prueba. Productos dentro de dispositivos. Ritmo calmado con una palabra destacada por línea.","27 s · 9:16"]},
+{id:"excel",cat:"brand",len:19,cap:["the offer","la oferta"],en:["Still in Excel?","Small businesses running on spreadsheets","Sell a digital setup with a clear entry price","One bold colour block per idea. Animated icons instead of stock footage. The price reveal saved for the last beat before the end card.","19 s · 9:16"],es:["¿Todavía en Excel?","Pequeños negocios que funcionan con hojas de cálculo","Vender una solución digital con un precio de entrada claro","Un bloque de color fuerte por idea. Íconos animados en lugar de stock. El precio se revela en el último beat antes del cierre.","19 s · 9:16"]},
+{id:"realestate",cat:"brand",len:16,cap:["sold!","¡vendida!"],en:["Real estate: goodbye to loose photos","Real estate agents and agencies","Show agents a better way to present a property than a pile of photos","Opens on an agent with a sale sign. Listing photos scroll inside a phone mockup with shallow depth of field. Ends on the property itself, then a clean end card.","16 s · 9:16"],es:["Bienes raíces: adiós a las fotos sueltas","Agentes y agencias inmobiliarias","Mostrar a los agentes una mejor forma de presentar una propiedad que un montón de fotos","Abre con una agente y el cartel de venta. Las fotos del inmueble se deslizan dentro de un teléfono con fondo desenfocado. Cierra en la propiedad y luego un final limpio.","16 s · 9:16"]},
+{id:"tools",cat:"brand",len:19,cap:["real people","gente real"],en:["Tools made for your business","Small business owners overwhelmed by admin","Make the viewer see themselves in the problem before showing the solution","Real-life footage of people at work instead of software screens. A frustrated first shot, then calmer scenes as the message turns. Serif and italic captions in the lower third.","19 s · 9:16"],es:["Herramientas a tu medida","Dueños de pequeños negocios abrumados por lo administrativo","Que el espectador se vea en el problema antes de mostrar la solución","Imágenes reales de personas trabajando en lugar de pantallas de software. Un primer plano de frustración y escenas más tranquilas cuando cambia el mensaje. Subtítulos en serif e itálica en el tercio inferior.","19 s · 9:16"]},
+{id:"services",cat:"brand",len:15,cap:["the menu","el menú"],en:["Services showcase","Business owners comparing agencies","Present several services in 15 seconds without feeling like a list","Devices floating on dark silk with slow light sweeps. One service per shot with a serif-and-italic title. Logo reveal with a soft glow at the end.","15 s · 9:16"],es:["Vitrina de servicios","Dueños de negocio comparando agencias","Presentar varios servicios en 15 segundos sin que parezca una lista","Dispositivos flotando sobre seda oscura con barridos de luz lentos. Un servicio por plano con título en serif e itálica. Cierre con el logo y un brillo suave.","15 s · 9:16"]},
+{id:"potential",cat:"brand",len:27,cap:["big words","palabras grandes"],en:["We believe in your business","Entrepreneurs who need a push to invest in growth","Deliver one confident message with nothing but type","Condensed headlines on black, cut on the beat. A timecode bar on top like a film slate. One key line in colour before the logo.","27 s · 9:16"],es:["Creemos en tu negocio","Emprendedores que necesitan un empujón para invertir en crecer","Transmitir un mensaje seguro solo con tipografía","Titulares condensados sobre negro, cortados en el beat. Una barra de tiempo arriba como claqueta. Una línea clave en color antes del logo.","27 s · 9:16"]}
+].map(w=>(w.cat=CAT[w.id],w));
+const PK={en:[
+["Video editing","Daily life & creator videos","Your raw clips turned into reels people watch until the end.",["Vlogs, events and travel reels","Influencer and UGC edits","Captions, music and colour","8, 12 or 20 reels a month"],[["cam","your raw clips"],["cut","cut to the beat"],["heart","ready to post"]]],
+["Motion graphics","Animated type & explainers","Ideas explained clearly, with type and animation that keep people watching.",["Animated text and titles","Explainers and tutorials","Phone and screen mockups","Subtitles synced to the voice"],[["type","the idea"],["spark","it moves"],["play","it sticks"]]],
+["Content marketing","Ads & brand videos","Videos that bring customers, made for ads, launches and your brand's page.",["Ad versions to test","Brand and launch videos","4:5, 1:1 and 9:16 sizes","Clear calls to action"],[["chat","the hook"],["cam","the proof"],["chart","the click"]]],
+["Content strategy","Plans, hooks & scripts","We plan what to post and why, so every video has a job.",["Monthly content calendar","Hooks and scripts for each video","Trend ideas adapted to your style","A simple monthly review of what worked"],[["cal","plan it"],["pen","script it"],["chart","learn from it"]]]],
+es:[
+["Edición de video","Día a día y creadoras","Tus clips en bruto convertidos en reels que la gente ve hasta el final.",["Vlogs, eventos y reels de viaje","Ediciones para influencers y UGC","Subtítulos, música y color","8, 12 o 20 reels al mes"],[["cam","tus clips"],["cut","cortes al ritmo"],["heart","listo para publicar"]]],
+["Motion graphics","Texto animado y explicativos","Ideas explicadas con claridad, con texto y animación que mantienen a la gente mirando.",["Texto y títulos animados","Explicativos y tutoriales","Mockups de teléfono y pantalla","Subtítulos sincronizados con la voz"],[["type","la idea"],["spark","se mueve"],["play","se queda"]]],
+["Marketing de contenidos","Anuncios y videos de marca","Videos que traen clientes, hechos para anuncios, lanzamientos y la página de tu marca.",["Versiones de anuncios para probar","Videos de marca y lanzamiento","Tamaños 4:5, 1:1 y 9:16","Llamados a la acción claros"],[["chat","el gancho"],["cam","la prueba"],["chart","el clic"]]],
+["Estrategia de contenido","Planes, ganchos y guiones","Planificamos qué publicar y por qué, para que cada video tenga una misión.",["Calendario de contenido mensual","Ganchos y guiones para cada video","Tendencias adaptadas a tu estilo","Revisión mensual sencilla de lo que funcionó"],[["cal","planificar"],["pen","escribir"],["chart","aprender"]]]]};
+const FEAT=["choose","nutcracker","memories"];
+const IGV={daily:"nutcracker",motion:"boca",influencer:"choose",marketing:"sitioweb"};
+let L="en",CUR="daily";
+try{const s=localStorage.getItem("sl-lang");if(s==="es"||s==="en")L=s}catch(e){}
+const $=s=>document.querySelector(s);
+const li=()=>L==="en"?0:1;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mmss=t=>String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0");
+const R=[-3,2.5,-1.5,3,-2.5,1.5,-2,2.8];
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canHover=matchMedia("(hover: hover)").matches;
+/* strongest video leads each folder */
+const LEAD={daily:"nutcracker",motion:"boca",influencer:"choose",marketing:"sitioweb"};
+const byCat=c=>W.filter(w=>w.cat===c).sort((a,b)=>(b.id===LEAD[c])-(a.id===LEAD[c]));
+const catName=c=>CATS.find(x=>x[0]===c)[1][li()];
+const stk=(n,pos,w,r,c="")=>`<svg class="stk ${c}" style="${pos};width:${w}px;--r:${r}deg" viewBox="0 0 48 48" aria-hidden="true"><use href="#s-${n}"/></svg>`;
+
+
+/* made for a real client (no stats shown) */
+const CLIENT=new Set(["sitioweb","tapcsmkt","excel","services","realestate","tools","potential"]);
+/* horizontal videos keep a horizontal frame */
+const HZ=new Set(["astro","boca","kinetic","leones","maslow","piragua","workflows"]);
+/* instagram phone */
+const IG={id:IGV.daily,step:"gallery",timers:[],auto:false};
+const igs=$("#igs");
+function igClear(){IG.timers.forEach(clearTimeout);IG.timers=[]}
+function igAt(ms,f){IG.timers.push(setTimeout(f,still?Math.min(ms,300):ms))}
+function igCat(){return (W.find(w=>w.id===IG.id)||{}).cat||CUR}
+function ig(step){
+  igClear();IG.step=step;const t=T[L].ig,id=IG.id,cat=igCat();
+  if(step==="gallery"){
+    const items=byCat(cat).slice(0,6);
+    igs.innerHTML=`<div class="igbar"><span aria-hidden="true">✕</span><b>${t.newReel}</b><button class="nx" data-ig="edit">${t.next}</button></div><div class="igprev"><img src="web/${id}.jpg" alt=""></div><div class="iggal">${items.map(w=>`<button data-pick="${w.id}" class="${w.id===id?"on":""}" aria-label="${esc(w[L][0])}"><img src="web/${w.id}.jpg" alt="" loading="lazy"></button>`).join("")}</div>`;
+    if(IG.auto)igAt(2200,()=>ig("edit"));
+  }else if(step==="edit"){
+    igs.innerHTML=`<div class="igbar"><button data-ig="gallery" aria-label="Back">‹</button><b>${t.edit}</b><button class="nx" data-ig="share" disabled id="ign">${t.next}</button></div><div class="igprev"><video src="web/${id}.mp4" muted autoplay loop playsinline></video><span class="igcapt" id="igc">${t.capt}</span></div><div class="tools">${t.tools.map(x=>`<span>${x}</span>`).join("")}</div><div class="tl"><div class="strip" style="background-image:url(web/${id}.jpg)"></div><span class="hd l"></span><span class="hd r"></span></div>`;
+    igs.querySelectorAll(".tools span").forEach((s,i)=>igAt(450*(i+1),()=>s.classList.add("on")));
+    igAt(1300,()=>{const c=$("#igc");if(c)c.classList.add("on")});
+    igAt(2100,()=>{const n=$("#ign");if(n){n.disabled=false;n.classList.add("go")}if(IG.auto)igAt(900,()=>ig("share"))});
+  }else if(step==="share"){
+    const cap=t.caps[cat]||"";
+    igs.innerHTML=`<div class="igbar"><button data-ig="edit" aria-label="Back">‹</button><b>${t.newReel}</b><span></span></div><div class="igshare"><img src="web/${id}.jpg" alt=""${HZ.has(id)?' class="h"':""}><p id="igt"></p></div><ul class="igrows"><li>${t.tag}</li><li>${t.loc}</li><li>${t.aud}</li></ul><button class="igbtn" data-ig="post" id="igb">${t.share}</button>`;
+    const p=$("#igt");let i=0;
+    const type=()=>{if(IG.step!=="share")return;p.textContent=cap.slice(0,++i);if(i<cap.length)igAt(38,type);else{$("#igb").classList.add("go");if(IG.auto)igAt(1100,()=>ig("post"))}};
+    if(still){p.textContent=cap;$("#igb").classList.add("go");if(IG.auto)igAt(1100,()=>ig("post"))}else igAt(300,type);
+  }else if(step==="post"){
+    igs.innerHTML=`<div class="igbar"><span></span><b>Instagram</b><span></span></div><div class="igup"><img src="web/${id}.jpg" alt=""><div class="pb"><i></i></div><span>${t.posting}</span></div>`;
+    igAt(1700,()=>ig("posted"));
+  }else{
+    igs.innerHTML=`<div class="reel"><video src="web/${id}.mp4" muted autoplay loop playsinline></video><span class="toast">✓ ${t.posted}</span><div class="side"><button class="lk" aria-label="${t.like}"><svg viewBox="0 0 24 24"><use href="#i-like"/></svg></button><button aria-label="${t.cmt}"><svg viewBox="0 0 24 24"><use href="#i-cmt"/></svg></button><button aria-label="${t.send}"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg></button></div><div class="meta"><b>solelune</b>${esc(t.caps[cat]||"")}</div><button class="again" data-ig="gallery">${t.again}</button></div>`;
+    igAt(700,()=>{const b=igs.querySelector(".lk");if(b)b.classList.add("on")});
+    IG.auto=false;
+  }
+}
+igs.addEventListener("click",e=>{
+  const p=e.target.closest("[data-pick]");if(p){IG.auto=false;IG.id=p.dataset.pick;ig("gallery");return}
+  const s=e.target.closest("[data-ig]");if(s&&!s.disabled){IG.auto=false;ig(s.dataset.ig);return}
+  const lk=e.target.closest(".lk");if(lk){lk.classList.toggle("on");return}
+  if(e.target.closest(".reel")&&IG.step==="posted")openW(IG.id);
+});
+function seeAll(){$("#seeall").textContent=T[L].seeall.replace("{n}",byCat(CUR).length).replace("{c}",catName(CUR))}
+function pickFolder(c){CUR=c;IG.id=IGV[c];IG.auto=true;igTouched=true;igObs.disconnect();document.querySelectorAll(".fd").forEach(f=>f.setAttribute("aria-pressed",f.dataset.c===c));seeAll();tray();igStarted=true;ig("gallery")}
+let igStarted=true,igTouched=false;
+igs.addEventListener("pointerdown",()=>{igTouched=true});
+const igObs=new IntersectionObserver(en=>{if(en.some(x=>x.isIntersecting)){igObs.disconnect();if(!igTouched){IG.auto=true;ig("gallery")}}},{threshold:.4});
+igObs.observe($(".phone"));
+
+/* work tray */
+function tray(){
+  const c=CATS.find(x=>x[0]===CUR),items=byCat(CUR);
+  document.querySelectorAll(".tb").forEach(b=>{const on=b.dataset.c===CUR;b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1});
+  $("#tray").innerHTML=`<p class="lead">${esc(c[2][li()])} · ${items.length} ${T[L].videos}</p><div class="wall">${items.map((w,i)=>`<button class="pc" data-id="${w.id}" style="--r:${R[i%R.length]}deg;--i:${i}"><span class="ph2"><img src="web/${w.id}-p.jpg" alt="" loading="lazy"><span class="cpt${CLIENT.has(w.id)?" cl":""}">${CLIENT.has(w.id)?T[L].client:T[L].concept}</span><span class="len">${mmss(w.len)}</span></span><span class="hand">${esc(w[L][0])}</span></button>`).join("")}</div>`;
+}
+
+/* try: survey */
+const scr=$("#screen"),raw=$("#raw");
+function fitRaw(){if(raw.videoWidth){const r=raw.videoWidth/raw.videoHeight;scr.style.setProperty("--ar",raw.videoWidth+"/"+raw.videoHeight);scr.classList.toggle("tall",r<1)}}raw.addEventListener("loadedmetadata",fitRaw);fitRaw();
+function applyPreview(){scr.className="screen g-"+VIBE+[...OPT_ON].map(o=>" o-"+o).join("")+(OPT_ON.has("vertical")?" v":"");fitRaw()}
+const OPT_ON=new Set(["captions","hook"]),PLAT=new Set(["Instagram"]);let VIBE="clean";
+function chips(){
+  const t=T[L];
+  $("#plats").innerHTML=t.plats.map((x,i)=>`<label class="chip"><input type="checkbox" value="${i}" ${PLAT.has(T.en.plats[i])?"checked":""}><span>${esc(x)}</span></label>`).join("");
+  $("#opts").innerHTML=t.opts.map(o=>`<label class="chip"><input type="checkbox" value="${o[0]}" ${OPT_ON.has(o[0])?"checked":""}><span>${esc(o[1])}</span></label>`).join("");
+  $("#vibes").innerHTML=t.vibes.map(v=>`<label class="chip"><input type="radio" name="vibe" value="${v[0]}" ${VIBE===v[0]?"checked":""}><span>${esc(v[1])}</span></label>`).join("");
+  const sel=$("#f-need"),cur=sel.selectedIndex;sel.innerHTML=PK[L].map(p=>`<option>${esc(p[0])}</option>`).join("")+`<option>${esc(t.notSure)}</option>`;sel.selectedIndex=Math.max(0,cur);
+}
+function request(){
+  const t=T[L],v=id=>$(id).value.trim();
+  const optNames=t.opts.filter(o=>OPT_ON.has(o[0])).map(o=>o[1]).join(", ");
+  const plats=t.plats.filter((x,i)=>PLAT.has(T.en.plats[i])).join(", ");
+  const lines=[t.hello,"",`${t.rName}: ${v("#f-name")}`,`${t.rHandle}: ${v("#f-handle")}`,`${t.rEmail}: ${v("#f-email")}`,`${t.rLink}: ${v("#f-link")}`,`${t.rPlat}: ${plats}`,`${t.rNeed}: ${$("#f-need").value}`,`${t.rOpts}: ${optNames}`,`${t.rVibe}: ${t.vibes.find(x=>x[0]===VIBE)[1]}`];
+  if(v("#f-goal"))lines.push(`${t.rGoal}: ${v("#f-goal")}`);
+  if(v("#f-notes"))lines.push(`${t.rNotes}: ${v("#f-notes")}`);
+  return lines.join("\n");
+}
+function updMail(){const t=T[L],n=$("#f-name").value.trim();$("#mailto").href=`mailto:${EMAIL}?subject=${encodeURIComponent(t.subj+(n?" · "+n:""))}&body=${encodeURIComponent(request())}`}
+$("#plats").addEventListener("change",e=>{const k=T.en.plats[+e.target.value];if(e.target.checked)PLAT.add(k);else PLAT.delete(k);updMail()});
+$("#opts").addEventListener("change",e=>{const i=e.target;if(i.checked)OPT_ON.add(i.value);else OPT_ON.delete(i.value);applyPreview();updMail()});
+$("#vibes").addEventListener("change",e=>{VIBE=e.target.value;applyPreview();updMail()});
+$("#req").addEventListener("input",updMail);
+$("#req").addEventListener("submit",async e=>{e.preventDefault();const m=$("#msg");try{await navigator.clipboard.writeText(request());m.textContent=T[L].copied}catch(err){m.textContent=T[L].copyFail}});
+
+/* send: star burst */
+function burst(x,y){for(let k=0;k<7;k++){const e=document.createElement("div");e.className="burst";e.innerHTML=`<svg viewBox="0 0 48 48"><use href="#s-${["star","heart","spark"][k%3]}"/></svg>`;document.body.appendChild(e);const a=(-160+k*23)*Math.PI/180,d=55+Math.random()*35;e.animate([{transform:`translate(${x-11}px,${y-11}px) scale(.3)`,opacity:1},{transform:`translate(${x-11+Math.cos(a)*d}px,${y-11+Math.sin(a)*d}px) scale(1)`,opacity:1,offset:.6},{transform:`translate(${x-11+Math.cos(a)*d*1.2}px,${y+9+Math.sin(a)*d*1.2}px) scale(.8)`,opacity:0}],{duration:950,easing:"ease-out"}).onfinish=()=>e.remove()}}
+$("#mailto").addEventListener("click",e=>{updMail();$("#msg").textContent=T[L].sent;if(!still){const r=e.currentTarget.getBoundingClientRect();burst(r.left+r.width/2,r.top+6)}});
+
+
+/* survey progress (commitment: people finish what they've started) */
+var touched3=false;
+function prog(){const v=id=>$(id).value.trim();const d=[!!(v("#f-name")&&/.+@.+\..+/.test(v("#f-email"))),!!v("#f-link"),touched3||!!v("#f-goal")];const n=d.filter(Boolean).length;
+  document.querySelectorAll(".prog .bars i").forEach((el,i)=>el.classList.toggle("on",i<n));$("#pgt").textContent=T[L]["pg"+n]}
+$("#req").addEventListener("input",prog);$("#req").addEventListener("change",e=>{if(e.target.closest("#opts,#vibes,#plats"))touched3=true;prog()});
+/* free-sample pill: shows after the hero, hides at the form */
+const freeb=$("#freeb");let pastHero=false,atTry=false;const showFree=()=>freeb.classList.toggle("on",pastHero&&!atTry);
+new IntersectionObserver(es=>{es.forEach(e=>{pastHero=!e.isIntersecting});showFree()}).observe($(".hero"));
+new IntersectionObserver(es=>{es.forEach(e=>{atTry=e.isIntersecting});showFree()},{threshold:.05}).observe($("#try"));
+
+/* stickers */
+const SPR=[[".hero","sun","right:16%;top:4.5%",54,-8,"f"],[".hero","moon","right:10%;bottom:13%",48,12,"f h"],[".hero","spark","left:3%;bottom:22%",30,0,"h"],[".hero","star","left:48%;bottom:10%",26,10,"h"],
+[".why","cloud","right:3%;top:5%",74,0,"f"],[".why","heart","left:2%;bottom:7%",34,-12,""],[".why","spark","right:32%;top:12%",24,0,"h"],[".why","star","left:40%;bottom:5%",22,14,"h"],
+[".about","moon","left:34%;top:6%",50,-10,"f h"],[".about","spark","left:4%;bottom:5%",26,0,""],[".about","star","right:4%;top:5%",30,12,""],
+[".styles","bow","left:5%;top:6%",62,-10,""],[".styles","sun","right:6%;top:8%",52,10,"f"],[".styles","heart","right:11%;bottom:9%",32,8,"h"],[".styles","star","left:9%;bottom:12%",30,-6,"h"],[".styles","spark","left:22%;top:30%",22,0,"h"],
+[".feat","spark","right:4%;top:7%",30,0,""],[".feat","cloud","left:2%;bottom:5%",64,0,"f h"],[".feat","star","left:44%;top:9%",24,-8,"h"],
+["#work","star","right:5%;top:5%",28,12,""],["#work","heart","left:1.5%;top:44%",26,-8,"h"],["#work","sun","right:3%;bottom:4%",40,0,"f h"],
+[".pkhead","sun","left:9%;top:18%",46,-6,"f"],[".pkhead","moon","right:9%;bottom:14%",42,8,"f"],[".pkhead","star","left:28%;bottom:10%",22,0,"h"],
+[".try","moon","right:5%;top:4%",56,-8,"f"],[".try","spark","left:2.5%;top:24%",26,0,"h"],[".try","star","right:36%;top:3%",22,0,"h"],[".try","heart","left:3%;bottom:4%",30,-10,"h"],
+["footer","star","right:46%;top:-12px",22,0,""]];
+SPR.forEach(([sel,n,pos,w,r,c])=>{const el=$(sel);if(el)el.insertAdjacentHTML("beforeend",stk(n,pos,w,r,c))});
+
+/* render */
+const fold=c=>`<button class="fd" data-c="${c[0]}" aria-pressed="${c[0]===CUR}"><svg class="bow" viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg>${esc(c[1][li()])}<small>${byCat(c[0]).length} ${T[L].videos}</small></button>`;
+function render(){
+  const t=T[L];
+  document.documentElement.lang=L;
+  document.querySelectorAll("[data-t]").forEach(el=>{const k=el.dataset.t;if(typeof t[k]==="string")el.textContent=t[k]});
+  document.querySelectorAll("[data-ta]").forEach(el=>{const v=t[el.dataset.ta];if(typeof v==="string")el.setAttribute(el.tagName==="IMG"?"alt":"aria-label",v)});
+  $("#b-en").setAttribute("aria-pressed",L==="en");$("#b-es").setAttribute("aria-pressed",L==="es");
+  $("#notes").innerHTML=t.notes.map((n,i)=>`<div class="note" style="--r:${[-2,1.5,-1,2.2][i]}deg"><span class="tape${i%2?" sun":""}"></span><span class="hand">${esc(n[0])}</span><p>${esc(n[1])}</p></div>`).join("");
+  $("#svc").innerHTML=t.svc.map(s=>`<span>${esc(s)}</span>`).join("");
+  $("#profile").innerHTML=t.prof.map(p=>`<dt>${esc(p[0])}</dt><dd>${esc(p[1])}</dd>`).join("");
+  $("#colL").innerHTML=fold(CATS[0])+fold(CATS[1]);$("#colR").innerHTML=fold(CATS[2])+fold(CATS[3]);
+  seeAll();
+  $("#featdl").innerHTML=t.feat.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("");
+  $("#phones").innerHTML=FEAT.map(id=>{const w=W.find(x=>x.id===id);return `<div><button class="ph" data-id="${id}" aria-label="${esc(w[L][0])}"><video src="web/${id}.mp4" poster="web/${id}.jpg" muted loop playsinline ${still?"":"autoplay"} preload="metadata"></video></button><p class="phcap">${esc(w[L][0])}</p></div>`}).join("");
+  $("#tabs").innerHTML=CATS.map(c=>`<button class="tb" role="tab" data-c="${c[0]}">${esc(c[1][li()])}<small>${byCat(c[0]).length}</small></button>`).join("");
+  tray();
+  $("#pks").innerHTML=PK[L].map((p,i)=>`<div class="pk"><div class="txt"><div class="num">${t.pkg} 0${i+1}</div><h3>${esc(p[0])}</h3><h4>${esc(p[1])}</h4><p>${esc(p[2])}</p><ul>${p[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul><a class="btn" href="#try" data-need="${i}">${t.ask}</a></div><div class="vhs v${i}"><div class="cas"><div class="tlab"><span class="hand">${esc(p[1])}</span><small>Sole Lune · SP 0${i+1}</small></div><div class="win"><i class="rl"></i><i class="rl"></i></div></div><div class="sleeve"><span class="pill">VHS · 0${i+1}</span><span class="caps st">${esc(p[0])}</span><span class="by">by Sole Lune</span><span class="bands"></span>${stk(["star","heart","spark","sun"][i],"right:-6%;top:-8%",46,12)}${stk(["spark","star","moon","star"][i],"left:-7%;bottom:18%",30,-10)}</div></div></div>`).join("");
+  chips();applyPreview();updMail();if(typeof prog==="function")prog();
+  {const au=IG.auto;IG.auto=false;ig(IG.step==="post"?"posted":IG.step);IG.auto=au&&IG.step==="gallery"}
+}
+function setLang(l){L=l;try{localStorage.setItem("sl-lang",l)}catch(e){}render()}
+$("#b-en").addEventListener("click",()=>setLang("en"));
+$("#b-es").addEventListener("click",()=>setLang("es"));
+
+/* player dialog */
+const dlg=$("#dlg"),pv=$("#pv");
+function openW(id){
+  const w=W.find(x=>x.id===id);if(!w)return;const d=w[L],c=CATS.find(c=>c[0]===w.cat);
+  pv.src=`web/${w.id}.mp4`;pv.poster=`web/${w.id}.jpg`;
+  $("#note").innerHTML=`<span class="hand">${esc(c[1][li()])} · ${T[L].note}</span><h2>${esc(d[0])}</h2><dl><dt>${T[L].aud}</dt><dd>${esc(d[1])}</dd><dt>${T[L].goal}</dt><dd>${esc(d[2])}</dd><dt>${T[L].choices}</dt><dd>${esc(d[3])}</dd><dt>${T[L].fmt}</dt><dd>${esc(d[4])}</dd></dl>`;
+  document.querySelectorAll("video").forEach(v=>{if(v!==pv)v.pause()});
+  if(!dlg.open)dlg.showModal();pv.play().catch(()=>{});
+}
+document.addEventListener("click",e=>{
+  const o=e.target.closest(".pc,.ph");if(o){openW(o.dataset.id);return}
+  const f=e.target.closest(".fd");if(f){pickFolder(f.dataset.c);return}
+  const tb=e.target.closest(".tb");if(tb){CUR=tb.dataset.c;tray();return}
+  const a=e.target.closest("[data-need]");if(a){$("#f-need").selectedIndex=+a.dataset.need;updMail()}
+});
+$("#tabs").addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const i=CATS.findIndex(c=>c[0]===CUR),n=(i+(e.key==="ArrowRight"?1:3))%4;CUR=CATS[n][0];tray();document.querySelector(`.tb[data-c="${CUR}"]`).focus()});
+const tr=$("#tray");
+tr.addEventListener("pointerover",e=>{if(!canHover||still)return;const p=e.target.closest(".pc");if(!p||p.querySelector("video"))return;const v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.src=`web/${p.dataset.id}.mp4`;p.querySelector(".ph2").appendChild(v);v.play().catch(()=>{})});
+tr.addEventListener("pointerout",e=>{const p=e.target.closest(".pc");if(!p||p.contains(e.relatedTarget))return;const v=p.querySelector("video");if(v){v.pause();v.remove()}});
+$("#x").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",()=>{pv.pause();pv.removeAttribute("src");pv.load();if(!still)document.querySelectorAll("#igs video,#phones video,#raw").forEach(v=>v.play().catch(()=>{}))});
+render();
+}
+</script>
+</body>
+</html>
